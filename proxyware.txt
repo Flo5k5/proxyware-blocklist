@@ -1,0 +1,391 @@
+! Title: Proxyware & Residential Proxy Blocklist
+! Description: Block proxyware apps and residential proxy SDKs that hijack user bandwidth
+! Homepage: https://github.com/Flo5k5/proxyware-blocklist
+! License: MIT
+! Last modified: 2026-02-13
+! Expires: 7 days
+! Version: 1.0.0
+!
+! This list targets proxyware — apps and SDKs that turn user devices into
+! residential proxy nodes, often without meaningful consent. It does NOT
+! block VPNs, DoH/DoT, or TOR (unlike broader proxy bypass lists).
+!
+! Format: AdGuard / uBlock Origin DNS syntax (||domain^)
+! Compatible with: AdGuard Home, Pi-hole (via conversion), uBlock Origin, NextDNS
+!
+! Sources: Hagezi DNS Blocklists, money4band, CashFactory,
+!          Trend Micro, Cisco Talos, Google Threat Intelligence
+!
+! Report false positives: https://github.com/Flo5k5/proxyware-blocklist/issues
+
+! ——————————————————————————————————————————————
+! Bright Data (formerly Luminati) + EarnApp
+! SDK embedded in third-party apps, plus standalone EarnApp
+! Parent company: Hola Networks Ltd
+! ——————————————————————————————————————————————
+||brightdata.com^
+||brightdata.de^
+||brightdata.digital^
+||brightdata.work^
+||bright-sdk.com^
+||lum-sdk.io^
+||luminati.io^
+||luminatinet.com^
+||clientsdk.luminatinet.com^
+||clientsdk.luminati-china.io^
+||luminati-holanetworksltd.netdna-ssl.com^
+||earnapp.com^
+||client.earnapp.com^
+||brdtnet.com^
+||brdtest.com^
+||123superproxy.com^
+||superproxy123.com^
+||perr.l-agent.me^
+||perr.l-err.biz^
+||perr.h-cdn.com^
+||tracker-server.high-cdn.com^
+||0i.sh-cdn.com^
+
+! ——————————————————————————————————————————————
+! Hola VPN
+! Free VPN that sells user bandwidth as residential proxies
+! Same parent company as Bright Data
+! ——————————————————————————————————————————————
+||hola.org^
+||client.hola.org^
+||hola-vpn.com^
+||client.hola-vpn.com^
+||hola-compat.com^
+||holabrowser.com^
+||client.holabrowser.com^
+||holafreevpn.com^
+||client.holafreevpn.com^
+||holasof.com^
+||holavpn.com^
+||holavpn.net^
+||client.holavpn.net^
+||holavpnandroid.com^
+||client.holavpnandroid.com^
+||holavpnextension.com^
+||client.holavpnextension.com^
+||holavpninstaller.com^
+||client.holavpninstaller.com^
+||holavpnrussia.com^
+||client.holavpnrussia.com^
+||holavpnworld.com^
+||client.holavpnworld.com^
+||holax.io^
+||client.holax.io^
+||hola-client-cdn4.b-cdn.net^
+||hola-rmt-update.b-cdn.net^
+
+! ——————————————————————————————————————————————
+! Honeygain
+! Standalone app — sell your bandwidth for money
+! ——————————————————————————————————————————————
+||honeygain.com^
+||honeygain.me^
+||api.honeygain.com^
+||analytics.honeygain.com^
+||reporting.honeygain.com^
+||ff.honeygain.com^
+||r.honeygain.money^
+||download.honeygain.com^
+||dashboard.honeygain.com^
+
+! ——————————————————————————————————————————————
+! IPRoyal / Pawns.app
+! Standalone app — share bandwidth for crypto/USD
+! ——————————————————————————————————————————————
+||iproyal.com^
+||api.iproyal.com^
+||ipv6-api.iproyal.com^
+||iproyal.sjv.io^
+||pawns.app^
+||dashboard.pawns.app^
+
+! ——————————————————————————————————————————————
+! PacketStream
+! SDK + standalone app
+! ——————————————————————————————————————————————
+||packetstream.io^
+
+! ——————————————————————————————————————————————
+! Peer2Profit
+! Standalone app — bandwidth sharing
+! ——————————————————————————————————————————————
+||peer2profit.app^
+||peer2profit.in^
+||check.peer2profit.site^
+||api.peer2profit.global^
+||updates.peer2profit.app^
+
+! ——————————————————————————————————————————————
+! Traffmonetizer
+! Standalone app — bandwidth monetization
+! ——————————————————————————————————————————————
+||traffmonetizer.com^
+||app.traffmonetizer.com^
+
+! ——————————————————————————————————————————————
+! Repocket
+! Standalone app — bandwidth sharing
+! ——————————————————————————————————————————————
+||repocket.co^
+||repocket.com^
+||app.repocket.co^
+||link.repocket.co^
+||repocket-cdn.fra1.cdn.digitaloceanspaces.com^
+||repocket-production.s3.fr-par.scw.cloud^
+
+! ——————————————————————————————————————————————
+! ProxyRack
+! Standalone app — sell bandwidth
+! ——————————————————————————————————————————————
+||proxyrack.com^
+||peer.proxyrack.com^
+
+! ——————————————————————————————————————————————
+! Earn.FM
+! Bandwidth sharing for crypto
+! ——————————————————————————————————————————————
+||earn.fm^
+||app.earn.fm^
+
+! ——————————————————————————————————————————————
+! Bitping
+! Decentralized bandwidth sharing
+! ——————————————————————————————————————————————
+||bitping.com^
+||app.bitping.com^
+
+! ——————————————————————————————————————————————
+! ProxyLite
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||proxylite.ru^
+||webproxy.proxylite.com^
+
+! ——————————————————————————————————————————————
+! Mysterium Network / MystNodes
+! Decentralized VPN / residential proxy network
+! ——————————————————————————————————————————————
+||mysterium.network^
+||mysteriumvpn.com^
+||mystnodes.com^
+||mystnodes.co^
+||sentry.mysterium.network^
+
+! ——————————————————————————————————————————————
+! Grass (getgrass.io)
+! Browser extension — bandwidth sharing for crypto
+! ——————————————————————————————————————————————
+||getgrass.io^
+||grass.io^
+||app.getgrass.io^
+||stage2-getgrass.com^
+||apps-grass-io.com^
+||grassfoundation-claim.app^
+
+! ——————————————————————————————————————————————
+! Nodepay
+! Bandwidth sharing for crypto
+! ——————————————————————————————————————————————
+||nodepay.ai^
+||nodepay.org^
+||opennodepay.com^
+||nodepay.cloud^
+||nodepaysai.com^
+||checker-nodepay.app^
+||checker-nodepay.com^
+||checker-nodepay.live^
+||eligibility-nodepay.com^
+||season2-nodepayai.com^
+
+! ——————————————————————————————————————————————
+! Gradient Network
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||gradient.network^
+||app.gradient.network^
+||gradientnetwork.xyz^
+
+! ——————————————————————————————————————————————
+! PacketShare
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||packetshare.io^
+
+! ——————————————————————————————————————————————
+! SpeedShare
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||speedshare.app^
+||dashboard.speedshare.app^
+
+! ——————————————————————————————————————————————
+! ProxyBase
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||proxybase.org^
+||dash.proxybase.org^
+
+! ——————————————————————————————————————————————
+! Teneo
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||teneo.pro^
+||dashboard.teneo.pro^
+
+! ——————————————————————————————————————————————
+! Dawn Internet
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||dawninternet.com^
+
+! ——————————————————————————————————————————————
+! Wipter
+! Bandwidth sharing
+! ——————————————————————————————————————————————
+||wipter.com^
+
+! ——————————————————————————————————————————————
+! Salad
+! Idle computing resources (GPU/bandwidth)
+! ——————————————————————————————————————————————
+||salad.com^
+||salad.io^
+
+! ——————————————————————————————————————————————
+! Infatica
+! SDK embedded in apps and browser extensions
+! ——————————————————————————————————————————————
+||infatica.io^
+
+! ——————————————————————————————————————————————
+! NetNut
+! Residential proxy provider with SDK
+! ——————————————————————————————————————————————
+||netnut.io^
+||ss.netnut.io^
+
+! ——————————————————————————————————————————————
+! IPIDEA Network
+! Massive residential proxy operation — multiple brands and SDKs
+! Disrupted by Google in January 2026
+! ——————————————————————————————————————————————
+||ipidea.io^
+||packetsdk.io^
+||packetsdk.net^
+||packetsdk.xyz^
+||earnsdk.io^
+||castarsdk.com^
+||hexsdk.com^
+||360proxy.com^
+||922proxy.com^
+||abcproxy.com^
+||cherryproxy.com^
+||ip2world.com^
+||lunaproxy.com^
+||piaproxy.com^
+||piaproxy.net^
+||pyproxy.com^
+||tabproxy.com^
+||doorvpn.com^
+||galleonvpn.com^
+||radishvpn.com^
+
+! ——————————————————————————————————————————————
+! Massive (joinmassive.com)
+! SDK-based residential proxy network
+! ——————————————————————————————————————————————
+||joinmassive.com^
+||network.joinmassive.com^
+||geo-network.joinmassive.com^
+
+! ——————————————————————————————————————————————
+! Urban VPN
+! Peer-to-peer residential proxy network
+! ——————————————————————————————————————————————
+||urban-vpn.com^
+||analytics.urban-vpn.com^
+||analytics-toolbar.urban-vpn.com^
+||stats.urban-vpn.com^
+
+! ——————————————————————————————————————————————
+! Tuxler VPN
+! Peer-to-peer VPN / residential proxy
+! ——————————————————————————————————————————————
+||tuxler.com^
+||tuxlervpn.com^
+
+! ——————————————————————————————————————————————
+! CashRaven (by Rayobyte)
+! Proxyware app for sourcing residential IPs
+! ——————————————————————————————————————————————
+||cashraven.io^
+||rayobyte.com^
+
+! ——————————————————————————————————————————————
+! Geonode
+! Residential proxy provider
+! ——————————————————————————————————————————————
+||geonode.com^
+||metrics.geonode.com^
+
+! ——————————————————————————————————————————————
+! LumiProxy
+! Residential proxy provider
+! ——————————————————————————————————————————————
+||lumiproxy.com^
+||analytics.lumiproxy.com^
+
+! ——————————————————————————————————————————————
+! Oxylabs
+! Commercial residential proxy provider
+! ——————————————————————————————————————————————
+||oxylabs.io^
+
+! ——————————————————————————————————————————————
+! Smartproxy
+! Commercial residential proxy provider
+! ——————————————————————————————————————————————
+||smartproxy.com^
+||smartproxy.org^
+||webproxy.smartproxy.org^
+||analytics.smartproxy.org^
+
+! ——————————————————————————————————————————————
+! GeoSurf
+! Commercial residential proxy provider
+! ——————————————————————————————————————————————
+||geosurf.io^
+
+! ——————————————————————————————————————————————
+! Other commercial residential proxy providers
+! ——————————————————————————————————————————————
+||webshare.io^
+||stormproxies.com^
+||proxyempire.io^
+||nodemaven.com^
+||proxyline.net^
+||proxiware.com^
+||proxyscrape.com^
+||soax.com^
+
+! ——————————————————————————————————————————————
+! PrivatProxy (Suspicious SDK infrastructure)
+! ——————————————————————————————————————————————
+||privatproxy-blog.com^
+||privatproxy-cdn.com^
+||privatproxy-chat.xyz^
+||privatproxy-endpoint.com^
+||privatproxy-endpoint.xyz^
+
+! ——————————————————————————————————————————————
+! Covert proxyware (SDKs bundled without clear consent)
+! Identified by Trend Micro and security researchers
+! ——————————————————————————————————————————————
+||decacopy.com^
+||stats.restminder.com^
+||config.appjolt.com^
