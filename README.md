@@ -1,3 +1,5 @@
+
+
 # Proxyware Blocklist
 
 DNS blocklist targeting **proxyware** — apps and SDKs that turn user devices into residential proxy nodes, often without meaningful consent.
@@ -24,7 +26,7 @@ pihole -a adlist add https://raw.githubusercontent.com/Flo5k5/proxyware-blocklis
 
 ### NextDNS / ControlD
 
-Add as a custom denylist using the raw URL above.
+Add as a custom denylist using the `proxyware.txt` URL above.
 
 ## What's Blocked
 
